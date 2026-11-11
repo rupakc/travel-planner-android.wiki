@@ -16,6 +16,7 @@ Source of truth for scope: the [design spec](https://github.com/rupakc/travel-pl
 - [Data-and-Offline](Data-and-Offline)
 - [Design-System-and-Theming](Design-System-and-Theming), [Localization](Localization), [Accessibility](Accessibility)
 - [Search-and-Filter](Search-and-Filter)
+- [Telemetry-and-Privacy](Telemetry-and-Privacy)
 - [Onboarding-and-Traveller-Types](Onboarding-and-Traveller-Types) (written by the onboarding team)
 - [Notifications-and-Push](Notifications-and-Push), [Firebase-Setup](Firebase-Setup) (written by the push team)
 
