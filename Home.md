@@ -8,6 +8,7 @@ Source of truth for scope: the [design spec](https://github.com/rupakc/travel-pl
 
 - [README](https://github.com/rupakc/travel-planner-android/blob/main/README.md) - what it is and quick start
 - [Architecture](Architecture), [Modules](Modules)
+- [Play (game)](Play)
 - [Adding-a-Feature](Adding-a-Feature), [Foundation-Interfaces](Foundation-Interfaces)
 
 ## Building blocks
